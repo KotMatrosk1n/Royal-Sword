@@ -1,0 +1,13 @@
+/romfs/
+/exefs/
+/publish/
+/staging/
+/private/
+/handoff/
+AGENTS.md
+*.key
+*.pem
+*.pfx
+*.dpapi
+*.nsp
+*.xci
