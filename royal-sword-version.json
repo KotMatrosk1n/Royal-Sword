@@ -1,5 +1,5 @@
 {
-  "version": "v0.0.9",
+  "version": "v0.1.0",
   "chunkedFiles": [
     {
       "path": "romfs/bin/sound/NX64/wwise/bank/Common.bnk",
