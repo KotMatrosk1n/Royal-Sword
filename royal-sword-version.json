@@ -1,16 +1,16 @@
 {
-  "version": "v0.2.8",
+  "version": "v0.2.9",
   "chunkedFiles": [
     {
       "path": "romfs/bin/sound/NX64/wwise/bank/Common.bnk",
       "size": 313418549,
-      "sha": "c0e434ff96f92b3c1572cdc73eca02abe9d09c61",
+      "sha": "beb37df60bde0b7a36205a612e6e39ba45eba793",
       "parts": [
-        "f0d2f979fc6d784b3b7e30f2f47b0a90eb6861c4",
-        "3e9ffe9effdb8d651612776464a41a0d34365bdc",
-        "05019e14fa88fc4142ab780382d3271fc13ca3e1",
-        "6a0f1d16ef3f1b245b74627e75b9f754564b3b4c",
-        "961af68e0cb0e911c7e0ff57b45b70ee6e55b6ff"
+        "82ae0e66b970424084ddead7b1659803d34852ec",
+        "849608360a4a7c1faaf4b87c7f03e6d8a5136ad7",
+        "c9a499499178255f4f822a26786de429bae68911",
+        "a3762aabcadc245bdc8bab3f661d3a4e45e71964",
+        "928d8cad4dede90f9ff00b32dad6acc2d31685cd"
       ]
     }
   ]
